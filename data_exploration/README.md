@@ -33,7 +33,5 @@ One-page summaries of each unit: mean waveform, ISI distribution, spike raster
 and PSTH.
 
 - `demo.ipynb` plots one unit.
-- `python run.py` plots every unit and saves the PNGs to
-  `cache/data_exploration/unit_summary_plots/`.
 
 Needs the behavior and spike-sorting NWB files.

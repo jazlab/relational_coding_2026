@@ -1,0 +1,28 @@
+# Exact versions of the direct dependencies that the installation and demo were
+# tested with (Python 3.12, macOS 15.7, December 2026). Install with
+#   pip install -r requirements_tested.txt
+# requirements.txt gives the looser minimum versions.
+
+# Analysis
+numpy==2.2.3
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.10.0
+seaborn==0.13.2
+scikit-learn==1.9.1
+joblib==1.6.0
+torch==2.15.0
+
+# Data access
+dandi==0.85.0
+pynwb==4.2.0
+
+# Notebooks
+jupyter==1.1.1
+nbformat==5.11.1
+
+# Task rendering
+moog-games==1.7
+pillow==11.3.0
+imageio==2.37.0
+moviepy==2.2.1
