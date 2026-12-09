@@ -32,4 +32,4 @@ interval drawn or printed, the bootstrap resampling.
 
 **672 of 1,339 neurons (50%) are single units** — 556 of Monkey P's 998 and 116 of Monkey E's
 341. Monkey E's panel is therefore the thin one; at 116 neurons it is comparable to
-`supp_figure_1`'s Elgar/DMFC panel (86).
+`supp_figure_1`'s Elgar/SEF panel (86).

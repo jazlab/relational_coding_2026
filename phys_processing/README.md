@@ -27,5 +27,5 @@ counts, trials = spike_counts_lib.unit_spike_counts("Perle", "2022-06-11", 100)
 ```
 
 `counts[i]` is the count vector for trial number `trials[i]`. `probe` is `s0`
-(DMFC) or `vprobe0`/`vprobe1` (FEF), and `quality` is `good` (single unit) or
+(SEF) or `vprobe0`/`vprobe1` (FEF), and `quality` is `good` (single unit) or
 `mua` (multi-unit).

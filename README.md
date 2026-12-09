@@ -3,7 +3,7 @@
 This repository contains the code and points to the data behind the paper
 ["A Relational Code for Objects in Primate Frontal Cortex"](https://doi.org/10.64898/2026.10.17.759839)
 (Watters et al., 2026, bioRxiv). The paper uses neurophysiology data
-recorded in the frontal cortex (DMFC and FEF) of two monkeys, Monkey P (`Perle`)
+recorded in the frontal cortex (SEF and FEF) of two monkeys, Monkey P (`Perle`)
 and Monkey E (`Elgar`), while they performed a multi-object working memory task.
 It also tests computational models against that data.
 
